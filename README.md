@@ -12,11 +12,11 @@
 | [**Laravel Zero Console**](https://github.com/jeffersongoncalves/laravel-zero-console) | `v1.0.2` | 1.1K | ⭐ 1 |
 | [**Laravel Zero Credentials**](https://github.com/jeffersongoncalves/laravel-zero-credentials) | `v1.0.1` | 460 | ⭐ 1 |
 | [**Laravel Zero Git**](https://github.com/jeffersongoncalves/laravel-zero-git) | `v1.0.1` | 469 | ⭐ 1 |
-| [**Laravel Zero Json Config**](https://github.com/jeffersongoncalves/laravel-zero-json-config) | `v1.0.1` | 721 | ⭐ 1 |
+| [**Laravel Zero Json Config**](https://github.com/jeffersongoncalves/laravel-zero-json-config) | `v1.0.1` | 722 | ⭐ 1 |
 | [**Laravel Zero Package Scaffold**](https://github.com/jeffersongoncalves/laravel-zero-package-scaffold) | `1.1.2` | 230 | ⭐ 1 |
 | [**Laravel Zero Self Update**](https://github.com/jeffersongoncalves/laravel-zero-self-update) | `v1.1.0` | 2.5K | ⭐ 1 |
 | [**Laravel Zero Support**](https://github.com/jeffersongoncalves/laravel-zero-support) | `v1.0.1` | 412 | ⭐ 1 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-07. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-08. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
