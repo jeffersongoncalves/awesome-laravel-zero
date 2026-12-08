@@ -8,14 +8,14 @@
 
 | Package | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Laravel Zero Api Client**](https://github.com/jeffersongoncalves/laravel-zero-api-client) | `v1.0.2` | 466 | ⭐ 1 |
+| [**Laravel Zero Api Client**](https://github.com/jeffersongoncalves/laravel-zero-api-client) | `v1.0.2` | 467 | ⭐ 1 |
 | [**Laravel Zero Console**](https://github.com/jeffersongoncalves/laravel-zero-console) | `v1.0.2` | 1.1K | ⭐ 1 |
-| [**Laravel Zero Credentials**](https://github.com/jeffersongoncalves/laravel-zero-credentials) | `v1.0.1` | 462 | ⭐ 1 |
-| [**Laravel Zero Git**](https://github.com/jeffersongoncalves/laravel-zero-git) | `v1.0.1` | 470 | ⭐ 1 |
-| [**Laravel Zero Json Config**](https://github.com/jeffersongoncalves/laravel-zero-json-config) | `v1.0.1` | 723 | ⭐ 1 |
+| [**Laravel Zero Credentials**](https://github.com/jeffersongoncalves/laravel-zero-credentials) | `v1.0.1` | 463 | ⭐ 1 |
+| [**Laravel Zero Git**](https://github.com/jeffersongoncalves/laravel-zero-git) | `v1.0.1` | 471 | ⭐ 1 |
+| [**Laravel Zero Json Config**](https://github.com/jeffersongoncalves/laravel-zero-json-config) | `v1.0.1` | 727 | ⭐ 1 |
 | [**Laravel Zero Package Scaffold**](https://github.com/jeffersongoncalves/laravel-zero-package-scaffold) | `1.1.2` | 231 | ⭐ 1 |
 | [**Laravel Zero Self Update**](https://github.com/jeffersongoncalves/laravel-zero-self-update) | `v1.1.0` | 2.5K | ⭐ 1 |
-| [**Laravel Zero Support**](https://github.com/jeffersongoncalves/laravel-zero-support) | `v1.0.1` | 413 | ⭐ 1 |
+| [**Laravel Zero Support**](https://github.com/jeffersongoncalves/laravel-zero-support) | `v1.0.1` | 414 | ⭐ 1 |
 
 ---
 
